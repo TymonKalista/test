@@ -1,0 +1,10 @@
+{
+    "name": "pizza",
+    "country": "Italy",
+    "numeric values": {
+        "kcal": 266,
+        "protein": 11.1
+    },
+    "isGood": true,
+    "types": ["margerita", "capriciossa", "hawaiian"]
+}

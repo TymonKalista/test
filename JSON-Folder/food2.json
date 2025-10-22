@@ -1,0 +1,42 @@
+[
+    {
+    "name": "pizza",
+    "country": "Italy",
+    "numeric values": {
+        "kcal": 266,
+        "protein": 11.1
+    },
+    "isGood": true,
+    "types": ["margerita", "capriciossa", "hawaiian"]
+    },
+    {
+    "name": "pasta",
+    "country": "Italy",
+    "numeric values": {
+        "kcal": 200,
+        "protein": 12.1
+    },
+    "isGood": true,
+    "types": ["carbonara", "bolognese"]
+    },
+    {
+    "name": "pierogi",
+    "country": "poland",
+    "numeric values": {
+        "kcal": 200,
+        "protein": 12.2
+    },
+    "isGood": false,
+    "types": ["ruskie", "z miesem"]
+    },
+    {
+    "name": "cheesecake",
+    "country": "greece",
+    "numeric values": {
+        "kcal": 300,
+        "protein": 25.1
+    },
+    "isGood": true,
+    "types": ["greek", "with rasins", "bask"]
+    }  
+]
